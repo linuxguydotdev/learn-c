@@ -22,6 +22,6 @@ int main(void) {
     printf(MAGENTA BOLD "+----------------------------+\n" RESET);
     printf(MAGENTA BOLD "|" RESET CYAN BOLD "        TRAINER CARD        " RESET MAGENTA BOLD "|\n" RESET);
     printf(MAGENTA BOLD "+----------------------------+\n" RESET);
-    printf(MAGENTA BOLD "|" RESET YELLOW BOLD " BASH | Badges: 3 | Partner: Emberpup " RESET MAGENTA BOLD "|\n" RESET);
+    printf(YELLOW BOLD "  Bash | Badges: 3 | Partner: Emberpup\n" RESET);
     return 0;
 }
