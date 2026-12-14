@@ -1,0 +1,14 @@
+# Build outputs
+*.o
+*.dSYM/
+a.out
+build/
+
+# Program binaries: list each one as you make it
+trainer-card/trainer_card
+
+# macOS
+.DS_Store
+
+# Secrets (API keys and tokens, later in the course)
+.env
